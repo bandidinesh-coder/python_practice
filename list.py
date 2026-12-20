@@ -1,0 +1,10 @@
+a=[10,20,30]
+# a.append(40)
+# a.remove(20)
+a.clear()
+#a.insert(1,50)
+print(a)
+#print(a)
+# print(a[0:2])
+# a.pop(2)
+# print(a)
