@@ -7,5 +7,5 @@ print(len(std))
 print("age"in std)
 del std["age"]
 print(max(std.values()))
-std["name"]="bhanu"
+std["gname"]="bhanu"
 print(std)
